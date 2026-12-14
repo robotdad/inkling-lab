@@ -1,0 +1,11 @@
+*
+!/.gitignore
+!/README.md
+!/fetch.py
+!/probe.py
+!/guard.py
+!/adapter.py
+!/compare.py
+!/test_lab.py
+!/RESULTS.md
+!/LICENSE
